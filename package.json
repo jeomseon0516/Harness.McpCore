@@ -1,0 +1,26 @@
+{
+  "name": "@jeomseon/mcp-route-core",
+  "version": "0.2.1",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.mjs",
+    "./config.schema.json": "./config.schema.json",
+    "./status.schema.json": "./status.schema.json",
+    "./staging/v1": "./adapter-v1.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "config.schema.json",
+    "status.schema.json",
+    "README.md",
+    "test/consumer.test.mjs",
+    "adapter-v1.mjs",
+    "NOTICE.md",
+    "RELEASE-NOTES.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  }
+}

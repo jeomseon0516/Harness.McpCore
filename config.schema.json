@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MCP route core scoped config v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "scope", "tools"],
+  "properties": {
+    "version": { "const": 1 },
+    "scope": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]*$", "not": { "pattern": "[^A-Za-z0-9._-]" } },
+    "tools": {
+      "type": "array", "uniqueItems": true, "maxItems": 128,
+      "items": { "$ref": "#/properties/scope" }
+    },
+    "ttlSeconds": { "type": "integer", "minimum": 30, "maximum": 86400, "default": 14400 }
+  }
+}
